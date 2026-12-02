@@ -169,6 +169,7 @@ export const SUITE_GROUPS: SuiteGroup[] = [
   'Neurophilosophy',
   'Philosophy of AI',
   'Philosophy of AI Ethics',
+  'Philosophy of Science & Explainability',
 ];
 
 export const TIERS: DifficultyTier[] = [

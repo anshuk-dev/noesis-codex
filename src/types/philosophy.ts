@@ -5,7 +5,8 @@ export type SuiteGroup =
   | 'Philosophy of Cognitive Science'
   | 'Neurophilosophy'
   | 'Philosophy of AI'
-  | 'Philosophy of AI Ethics';
+  | 'Philosophy of AI Ethics'
+  | 'Philosophy of Science & Explainability';
 
 export interface SubfieldOverview {
   id: string;

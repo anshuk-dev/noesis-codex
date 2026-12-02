@@ -117,7 +117,7 @@ export function SuiteRail({
         <div className="suite-brand">
           <div className="suite-brand-title">
             <BookOpen size={17} strokeWidth={1.9} aria-hidden="true" />
-            <span>15 Suites · 45 Subfields</span>
+            <span>18 Suites · 54 Subfields</span>
           </div>
           <button
             type="button"

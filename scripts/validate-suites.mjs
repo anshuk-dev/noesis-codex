@@ -17,6 +17,9 @@ export const EXPECTED_IDS = [
   'ai-ethics-alignment-control',
   'ai-ethics-fairness-opacity',
   'ai-ethics-responsibility-welfare',
+  'science-methods-realism',
+  'science-explanation-causation',
+  'xai-epistemology-philosophy',
 ];
 
 const onlyArg = process.argv.find((a) => a.startsWith('--only='))?.split('=')[1];

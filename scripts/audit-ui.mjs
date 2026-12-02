@@ -400,13 +400,14 @@ with sync_playwright() as p:
             "ok": clicked and attr == theme_id,
         }
 
-    # 2. Switch suites across all 5 pillars
+    # 2. Switch suites across all 6 pillars
     suite_probes = [
         ("Philosophy of Mind", ["Dualism, Physicalism", "Consciousness, Qualia"]),
         ("Philosophy of Cognitive Science", ["Computation, LOT", "4E Cognition"]),
         ("Neurophilosophy", ["Neuroreductionism", "NCC, Split-Brain"]),
         ("Philosophy of AI", ["Turing Test", "Foundation Models"]),
         ("Philosophy of AI Ethics", ["Value Alignment", "Fairness Impossibility"]),
+        ("Philosophy of Science & Explainability", ["Method, Confirmation", "Explainable AI"]),
     ]
     for group_name, candidates in suite_probes:
         ensure_suite_rail_open(page)

@@ -137,6 +137,33 @@ export const SUITE_CATALOG: SuiteMeta[] = [
     guideWords: 'ACCOUNTABILITY — MORAL STATUS',
     questionCount: 300,
   },
+  {
+    id: 'science-methods-realism',
+    code: '16',
+    title: 'Philosophy of Science: Method, Confirmation & Realism',
+    subtitle: 'Demarcation, Quine–Duhem, Bayesianism, Idealized Models & Structural Realism',
+    group: 'Philosophy of Science & Explainability',
+    guideWords: 'DEMARCATION — REALISM',
+    questionCount: 300,
+  },
+  {
+    id: 'science-explanation-causation',
+    code: '17',
+    title: 'Scientific Explanation, Causation & Explainability',
+    subtitle: 'Covering Laws, Interventionism, Mechanisms, Understanding & Epistemic Opacity',
+    group: 'Philosophy of Science & Explainability',
+    guideWords: 'EXPLANATION — UNDERSTANDING',
+    questionCount: 300,
+  },
+  {
+    id: 'xai-epistemology-philosophy',
+    code: '18',
+    title: 'Philosophy of Explainable AI (XAI) & Opacity',
+    subtitle: 'Post-Hoc vs. Intrinsic Fidelity, Link Uncertainty, Pragmatic XAI & Placebos',
+    group: 'Philosophy of Science & Explainability',
+    guideWords: 'EXPLAINABILITY — RECOURSE',
+    questionCount: 300,
+  },
 ];
 
 const suiteModules: Record<string, () => Promise<{ default: PhilosophySuite }>> = {
@@ -155,6 +182,9 @@ const suiteModules: Record<string, () => Promise<{ default: PhilosophySuite }>> 
   'ai-ethics-alignment-control': () => import('./suites/ai-ethics-alignment-control'),
   'ai-ethics-fairness-opacity': () => import('./suites/ai-ethics-fairness-opacity'),
   'ai-ethics-responsibility-welfare': () => import('./suites/ai-ethics-responsibility-welfare'),
+  'science-methods-realism': () => import('./suites/science-methods-realism'),
+  'science-explanation-causation': () => import('./suites/science-explanation-causation'),
+  'xai-epistemology-philosophy': () => import('./suites/xai-epistemology-philosophy'),
 };
 
 const expansionModules = import.meta.glob<{ default: SuiteExpansion }>(
