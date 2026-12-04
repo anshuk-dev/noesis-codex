@@ -13,7 +13,12 @@ import {
   Layers,
 } from 'lucide-react';
 import type { SuiteMeta } from '../types/philosophy';
-import type { ThemeId, TypographySettings, WorkspaceTab } from '../utils/storage';
+import type {
+  ThemeId,
+  TypographySettings,
+  UxArchitectureId,
+  WorkspaceTab,
+} from '../utils/storage';
 import {
   CODEX_NETWORK,
   COMPANION_LIBRARIES,
@@ -31,6 +36,8 @@ interface TopBarProps {
   sourceCount: number;
   theme: ThemeId;
   onSelectTheme: (theme: ThemeId) => void;
+  ux?: UxArchitectureId;
+  onSelectUx?: (ux: UxArchitectureId) => void;
   typography: TypographySettings;
   onChangeTypography: (next: TypographySettings) => void;
   onSelectTab: (tab: WorkspaceTab) => void;
@@ -61,6 +68,8 @@ export function TopBar({
   sourceCount,
   theme,
   onSelectTheme,
+  ux,
+  onSelectUx,
   typography,
   onChangeTypography,
   onSelectTab,
@@ -107,11 +116,11 @@ export function TopBar({
             type="button"
             className="topbar-brand-btn"
             onClick={onOpenSuiteRail}
-            aria-label="Open Mind, Cognition, Neuro & AI suites library (Cmd+K)"
-            title="Switch Mind, Cognition, Neurophilosophy or AI domain (⌘K)"
+            aria-label="Open domains library (Cmd+K)"
+            title="Switch philosophical domain (⌘K)"
           >
             <BookOpen size={15} strokeWidth={1.9} aria-hidden="true" />
-            <span className="topbar-brand-name">Noesis Codex</span>
+            <span className="topbar-brand-name">Sophos Codex</span>
           </button>
 
           <button
@@ -190,7 +199,7 @@ export function TopBar({
                 <div className="codex-network-list">
                   {CODEX_NETWORK.map((entry) => {
                     const isCurrent = entry.id === currentCodexId;
-                    const href = buildCodexHref(entry, theme, typography);
+                    const href = buildCodexHref(entry, theme, typography, ux);
                     return isCurrent ? (
                       <div
                         key={entry.id}
@@ -252,6 +261,8 @@ export function TopBar({
             onChange={onChangeTypography}
             theme={theme}
             onSelectTheme={onSelectTheme}
+            ux={ux}
+            onSelectUx={onSelectUx}
           />
 
           <button

@@ -20,18 +20,20 @@ import {
   loadProgressMap,
   loadTheme,
   loadTypography,
+  loadUxMode,
   saveActiveSuiteId,
   saveProgressMap,
   saveTheme,
   saveTypography,
+  saveUxMode,
   type ExamMode,
   type ProgressMap,
   type ThemeId,
   type TypographySettings,
+  type UxArchitectureId,
   type WorkspaceTab,
 } from './utils/storage';
 import { CODEX_NETWORK, COMPANION_LIBRARIES, buildCodexHref } from './data/codexNetwork';
-import { getMoodMeta } from './data/designMoods';
 import { SuiteRail } from './components/SuiteRail';
 import { TopBar } from './components/TopBar';
 import { ScholiaRail } from './components/ScholiaRail';
@@ -51,6 +53,7 @@ export function App() {
   const validIds = useMemo(() => SUITE_CATALOG.map((s) => s.id), []);
 
   const [theme, setTheme] = useState<ThemeId>(() => loadTheme());
+  const [ux, setUx] = useState<UxArchitectureId>(() => loadUxMode(theme));
   const [typography, setTypography] = useState<TypographySettings>(() =>
     loadTypography(),
   );
@@ -88,13 +91,16 @@ export function App() {
   const [suiteDrawerOpen, setSuiteDrawerOpen] = useState(false);
   const [scholiaDrawerOpen, setScholiaDrawerOpen] = useState(false);
 
-  // Apply mood theme attribute to root html element
+  // Apply UI visual theme + independent UX architecture to root html element
   useEffect(() => {
-    const moodMeta = getMoodMeta(theme);
     document.documentElement.setAttribute('data-theme', theme);
-    document.documentElement.setAttribute('data-ux', moodMeta.uxId);
     saveTheme(theme);
   }, [theme]);
+
+  useEffect(() => {
+    document.documentElement.setAttribute('data-ux', ux);
+    saveUxMode(ux);
+  }, [ux]);
 
   // Apply reading typography CSS tokens to root html element
   useEffect(() => {
@@ -420,6 +426,8 @@ export function App() {
           sourceCount={activeSuite?.primarySources.length ?? 0}
           theme={theme}
           onSelectTheme={setTheme}
+          ux={ux}
+          onSelectUx={setUx}
           typography={typography}
           onChangeTypography={setTypography}
           onSelectTab={setActiveTab}
@@ -511,7 +519,7 @@ export function App() {
                 <div className="codex-eco-grid">
                   {CODEX_NETWORK.map((entry) => {
                     const isCurrent = entry.id === 'noesis';
-                    const href = buildCodexHref(entry, theme, typography);
+                    const href = buildCodexHref(entry, theme, typography, ux);
                     return isCurrent ? (
                       <div key={entry.id} className="codex-eco-card is-current">
                         <div className="codex-eco-top">
