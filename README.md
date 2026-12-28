@@ -1,15 +1,15 @@
 # Noesis Codex — Mind, Cognitive Science, Neurophilosophy & AI Mastery Studio
 
-**Live Studio:** [https://noesis-codex.pages.dev/](https://noesis-codex.pages.dev/)
+**Live Studio:** [https://codex-one.pages.dev/noesis/](https://codex-one.pages.dev/noesis/)
 
 ### Connected Codex Ecosystem (16,900 Questions + Master Booklist Across 4 Studios)
 
 | Codex Studio | Coverage | Live App URL | Repository |
 | :--- | :--- | :--- | :--- |
-| **Sophos Codex** | 23 Domains · 5,750 Questions (Western, Indian & Global Philosophy) | [https://sophos-codex.pages.dev/](https://sophos-codex.pages.dev/) | [anshuk-dev/sophos-codex](https://github.com/anshuk-dev/sophos-codex) |
-| **Bodhi Codex** | 23 Eras & Schools · 5,750 Questions (Buddhist Philosophy & Logic) | [https://bodhi-codex.pages.dev/](https://bodhi-codex.pages.dev/) | [anshuk-dev/bodhi-codex](https://github.com/anshuk-dev/bodhi-codex) |
-| **Noesis Codex** | 18 Suites · 5,400 Questions (Mind, CogSci, Neuro, AI, Science & XAI) | [https://noesis-codex.pages.dev/](https://noesis-codex.pages.dev/) | [anshuk-dev/noesis-codex](https://github.com/anshuk-dev/noesis-codex) |
-| **Master Booklist** | 809 Primary Works (Neuroscience EN/HI & All Philosophical Books) | [https://codex-books.pages.dev/](https://codex-books.pages.dev/) | [anshuk-dev/codex-booklist](https://github.com/anshuk-dev/codex-booklist) |
+| **Sophos Codex** | 23 Domains · 5,750 Questions (Western, Indian & Global Philosophy) | [https://codex-one.pages.dev/sophos/](https://codex-one.pages.dev/sophos/) | [anshuk-dev/sophos-codex](https://github.com/anshuk-dev/sophos-codex) |
+| **Bodhi Codex** | 23 Eras & Schools · 5,750 Questions (Buddhist Philosophy & Logic) | [https://codex-one.pages.dev/bodhi/](https://codex-one.pages.dev/bodhi/) | [anshuk-dev/bodhi-codex](https://github.com/anshuk-dev/bodhi-codex) |
+| **Noesis Codex** | 18 Suites · 5,400 Questions (Mind, CogSci, Neuro, AI, Science & XAI) | [https://codex-one.pages.dev/noesis/](https://codex-one.pages.dev/noesis/) | [anshuk-dev/noesis-codex](https://github.com/anshuk-dev/noesis-codex) |
+| **Master Booklist** | 809 Primary Works (Neuroscience EN/HI & All Philosophical Books) | [https://codex-one.pages.dev/books/](https://codex-one.pages.dev/books/) | [anshuk-dev/codex-booklist](https://github.com/anshuk-dev/codex-booklist) |
 
 All four Codex apps are directly linked via the top-bar **Codexes** switcher, the **Suite Drawer** network bar, and the **Connected Codex Ecosystem** footer (preserving active appearance theme & desktop layout width across portals). Settings (`Aa`) also include **Desktop Canvas Mode** (`Centered 1120px`, `Wide 1440px`, `Full Screen 100%` default) and a one-click **Browser Fullscreen** toggle.
 
@@ -59,11 +59,11 @@ npm run build     # TypeScript check + Vite production build
 
 ## Connected Codex Network & Primary Booklists
 
-- **Sophos Codex** (Western & Global Philosophy): [https://sophos-codex.pages.dev/](https://sophos-codex.pages.dev/)
-- **Bodhi Codex** (Buddhist Philosophy & Abhidhamma): [https://bodhi-codex.pages.dev/](https://bodhi-codex.pages.dev/)
-- **Noesis Codex** (Mind, CogSci, Neurophilosophy & AI): [https://noesis-codex.pages.dev/](https://noesis-codex.pages.dev/)
-- **Master Booklist** (Neuroscience & All Philosophical Books, 809 Works): [https://codex-books.pages.dev/](https://codex-books.pages.dev/)
-- **Neuro Study Library** (Private Bilingual EN/HI Reader, 7 Textbooks): [https://neuro-study-private.savoryrain2.chatgpt.site/](https://neuro-study-private.savoryrain2.chatgpt.site/)
+- **Sophos Codex** (Western & Global Philosophy): [https://codex-one.pages.dev/sophos/](https://codex-one.pages.dev/sophos/)
+- **Bodhi Codex** (Buddhist Philosophy & Abhidhamma): [https://codex-one.pages.dev/bodhi/](https://codex-one.pages.dev/bodhi/)
+- **Noesis Codex** (Mind, CogSci, Neurophilosophy & AI): [https://codex-one.pages.dev/noesis/](https://codex-one.pages.dev/noesis/)
+- **Master Booklist** (Neuroscience & All Philosophical Books, 809 Works): [https://codex-one.pages.dev/books/](https://codex-one.pages.dev/books/)
+- **Neuro Study Library** (Private Bilingual EN/HI Reader, 7 Textbooks): [https://codex-one.pages.dev/neuro/](https://codex-one.pages.dev/neuro/)
 - **Primary Books Reader** (Private 382-Monograph Repo): [https://github.com/anshuk-dev/books-reader](https://github.com/anshuk-dev/books-reader)
-- **Abhidhamma Reader** & **Tipitaka App**: [abhidhamma-reader](https://abhidhamma-app.pages.dev/) · [tipitaka-app](https://tipitaka-app-7o5.pages.dev)
-- **Rapid Interview Q-Banks**: [Philosophy Q-Bank](https://phil-qbank.pages.dev/) · [Mind, Neuro & AI Q-Bank](https://mind-qbank.pages.dev/)
+- **Abhidhamma Reader** & **Tipitaka App**: [abhidhamma-reader](https://codex-one.pages.dev/abhidhamma/) · [tipitaka-app](https://tipitaka-app-7o5.pages.dev)
+- **Rapid Interview Q-Banks**: [Philosophy Q-Bank](https://codex-one.pages.dev/phil-q/) · [Mind, Neuro & AI Q-Bank](https://codex-one.pages.dev/mind-q/)

@@ -16,12 +16,14 @@ export interface CompanionLibraryEntry {
   id: string;
   name: string;
   shortName: string;
-  access: 'Private Reader' | 'Passcode Portal' | 'Public App';
+  access: 'Cloudflare App' | 'Passcode Portal' | 'Public App' | 'Private Reader';
   coverage: string;
   tagline: string;
   url: string;
   repoUrl?: string;
 }
+
+export const CODEX_HUB_URL = 'https://codex-one.pages.dev/';
 
 export const CODEX_NETWORK: CodexPortalEntry[] = [
   {
@@ -30,7 +32,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Sophos',
     tagline: 'Western, Political, Moral, Aesthetics, Continental & Indian Philosophy',
     coverage: '23 Suites · 5,750 Qs',
-    url: 'https://sophos-codex.pages.dev/',
+    url: 'https://codex-one.pages.dev/sophos/',
     repoUrl: 'https://github.com/anshuk-dev/sophos-codex',
   },
   {
@@ -39,7 +41,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Bodhi',
     tagline: 'Early Buddhism, Abhidhamma, Madhyamaka, Yogacara, Pramana & Zen',
     coverage: '23 Suites · 5,750 Qs',
-    url: 'https://bodhi-codex.pages.dev/',
+    url: 'https://codex-one.pages.dev/bodhi/',
     repoUrl: 'https://github.com/anshuk-dev/bodhi-codex',
   },
   {
@@ -48,7 +50,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Noesis',
     tagline: 'Philosophy of Mind, CogSci, Neurophilosophy, AI, Science, Explainability & XAI',
     coverage: '18 Suites · 5,400 Qs',
-    url: 'https://noesis-codex.pages.dev/',
+    url: 'https://codex-one.pages.dev/noesis/',
     repoUrl: 'https://github.com/anshuk-dev/noesis-codex',
   },
   {
@@ -57,7 +59,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Books',
     tagline: 'Unified Neuroscience (EN/HI), Mind, AI, Western & Buddhist Primary Canon',
     coverage: '809 Works · 93 OA',
-    url: 'https://codex-books.pages.dev/',
+    url: 'https://codex-one.pages.dev/books/',
     repoUrl: 'https://github.com/anshuk-dev/codex-booklist',
   },
 ];
@@ -67,10 +69,10 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     id: 'neuro-study',
     name: 'Neuro Study Library',
     shortName: 'Neuro EN/HI',
-    access: 'Private Reader',
+    access: 'Cloudflare App',
     coverage: '7 Bilingual Texts',
-    tagline: 'Owner-private English/Hindi reader (Craver, Clark, Bennett & Hacker, Churchland, Metzinger, Gouveia, Bechtel & Huang)',
-    url: 'https://neuro-study-private.savoryrain2.chatgpt.site/',
+    tagline: 'Bilingual English/Hindi neuroscience reader (Craver, Clark, Bennett & Hacker, Churchland, Metzinger, Gouveia, Bechtel & Huang)',
+    url: 'https://codex-one.pages.dev/neuro/',
     repoUrl: 'https://github.com/anshuk-dev/neuro-study-library',
   },
   {
@@ -80,7 +82,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Passcode Portal',
     coverage: '382 Monographs',
     tagline: 'Online Aetheria PDF Reader via auto-synced Cloudflare Tunnel (Passcode protected)',
-    url: 'https://codex-books.pages.dev/reader.html',
+    url: 'https://codex-one.pages.dev/books/reader.html',
     repoUrl: 'https://github.com/anshuk-dev/books-reader',
   },
   {
@@ -90,7 +92,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: '7 Pitaka Treatises',
     tagline: 'Canonical Abhidhamma Reader covering Dhammasangani through Patthana Conditional Relations',
-    url: 'https://abhidhamma-app.pages.dev/',
+    url: 'https://codex-one.pages.dev/abhidhamma/',
     repoUrl: 'https://github.com/anshuk-dev/abhidhamma-reader',
   },
   {
@@ -100,7 +102,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: 'Pali Canon',
     tagline: 'Complete Vinaya, Sutta & Abhidhamma Pali Canon reader',
-    url: 'https://tipitaka-app-7o5.pages.dev',
+    url: 'https://codex-one.pages.dev/tipitaka/',
   },
   {
     id: 'philosophy-qbank',
@@ -109,7 +111,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: 'Rapid Recall',
     tagline: 'Fast interview & revision bank for general philosophy canons',
-    url: 'https://phil-qbank.pages.dev/',
+    url: 'https://codex-one.pages.dev/phil-q/',
     repoUrl: 'https://github.com/anshuk-dev/philosophy-question-bank',
   },
   {
@@ -119,7 +121,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: 'Rapid Recall',
     tagline: 'Fast interview & revision bank for Philosophy of Mind, Neuroscience & AI',
-    url: 'https://mind-qbank.pages.dev/',
+    url: 'https://codex-one.pages.dev/mind-q/',
     repoUrl: 'https://github.com/anshuk-dev/philosophy-mind-neuro-ai-bank',
   },
 ];
