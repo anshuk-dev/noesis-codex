@@ -3448,13 +3448,14 @@ body {
 /* Browser-Audit Polish: Prevent 1280px tab clipping & lift dark Expert badge contrast */
 @media (min-width: 1024px) and (max-width: 1380px) {
   .topbar-tab {
-    padding: 4px 8px;
-    font-size: 0.72rem;
-    gap: 4px;
+    padding: 4px 7px;
+    font-size: 0.71rem;
+    gap: 3px;
   }
+  .topbar-tabs { gap: 1px; padding: 2px; }
   .topbar-domain-pill {
-    max-width: 165px;
-    padding: 4px 9px;
+    max-width: 145px;
+    padding: 4px 8px;
   }
 }
 .ladder-row.is-spotlight .ledger-pill.is-danger {
