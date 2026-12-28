@@ -14,7 +14,7 @@ body {
 
   /* Typography */
   --font-serif: 'Newsreader', 'EB Garamond', Georgia, serif;
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', sans-serif;
+  --font-sans: "SF Pro Display", "SF Pro Text", -apple-system, BlinkMacSystemFont, 'Plus Jakarta Sans', "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-mono: 'JetBrains Mono', 'IBM Plex Mono', ui-monospace, monospace;
   --mood-ui-font: var(--font-sans);
 
@@ -30,13 +30,13 @@ body {
   --reading-align: left;
 
   /* Architectural Geometry & Atmospheric Tokens */
-  --radius-panel: 18px;
-  --radius-card: 14px;
+  --radius-panel: 24px;
+  --radius-card: 18px;
   --radius-control: 10px;
-  --radius-pill: 999px;
+  --radius-pill: 980px;
   --page-bg-pattern: none;
   --topbar-border: 1px solid var(--border-hairline);
-  --topbar-backdrop: saturate(180%) blur(22px);
+  --topbar-backdrop: saturate(180%) blur(20px);
   --surface-top-rule: none;
   --header-rule-weight: 1px solid var(--border-hairline);
 
@@ -44,17 +44,17 @@ body {
   --bg-ground: #F5F5F7;
   --bg-surface: #FFFFFF;
   --bg-subtle: #EAEAEF;
-  --bg-tint: #FBFBFD;
+  --bg-tint: #FAFAFC;
   --bg-hover: #E5E5EA;
-  --glass-bg: rgba(255, 255, 255, 0.78);
-  --glass-drawer: rgba(255, 255, 255, 0.92);
+  --glass-bg: rgba(250, 250, 252, 0.80);
+  --glass-drawer: rgba(250, 250, 252, 0.94);
 
   --ink-primary: #1D1D1F;
   --ink-secondary: #424245;
   --ink-muted: #6E6E73;
 
-  --border-hairline: rgba(29, 29, 31, 0.09);
-  --border-strong: rgba(29, 29, 31, 0.18);
+  --border-hairline: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.16);
 
   /* Obsidian Bento Spotlight Zone */
   --spotlight-bg: #111113;
@@ -78,7 +78,7 @@ body {
 
   /* Cupertino Semantic Accents */
   --accent-primary: #0071E3;
-  --accent-primary-hover: #005BB5;
+  --accent-primary-hover: #0076DF;
   --accent-primary-soft: #EBF4FF;
   --accent-primary-border: #B3D4FC;
 
@@ -96,15 +96,15 @@ body {
 
   /* Solid Filled Control Tokens (WCAG >= 4.7:1) */
   --accent-fill-primary: #0071E3;
-  --accent-fill-primary-hover: #005BB5;
+  --accent-fill-primary-hover: #006EDB;
   --accent-fill-valid: #1B7A43;
   --accent-fill-danger: #C92A2A;
   --on-accent-ink: #FFFFFF;
 
   /* Single Elevation: Shadow-only on light surfaces */
-  --card-border: 1px solid transparent;
-  --shadow-card: 0 2px 14px rgba(0, 0, 0, 0.045);
-  --shadow-hover: 0 8px 28px rgba(0, 0, 0, 0.085);
+  --card-border: 1px solid rgba(0, 0, 0, 0.05);
+  --shadow-card: none;
+  --shadow-hover: none;
   --shadow-pill: 0 1px 4px rgba(0, 0, 0, 0.08);
   --shadow-drawer: 0 24px 64px rgba(0, 0, 0, 0.16);
 
@@ -121,29 +121,29 @@ body {
 
 [data-theme='obsidian'] {
   color-scheme: dark;
-  --mood-ui-font: 'Inter', var(--font-sans);
+  --mood-ui-font: var(--font-sans);
 
-  --radius-panel: 14px;
-  --radius-card: 12px;
+  --radius-panel: 24px;
+  --radius-card: 18px;
   --radius-control: 8px;
   --radius-pill: 999px;
   --page-bg-pattern: none;
   --topbar-border: 1px solid var(--border-hairline);
-  --topbar-backdrop: saturate(160%) blur(18px);
+  --topbar-backdrop: saturate(180%) blur(20px);
   --surface-top-rule: none;
   --header-rule-weight: 1px solid var(--border-hairline);
 
-  --bg-ground: #0B0B0D;
-  --bg-surface: #161618;
-  --bg-subtle: #222226;
-  --bg-tint: #1C1C1F;
-  --bg-hover: #2C2C32;
-  --glass-bg: rgba(22, 22, 24, 0.80);
-  --glass-drawer: rgba(22, 22, 24, 0.96);
+  --bg-ground: #000000;
+  --bg-surface: #1D1D1F;
+  --bg-subtle: #2C2C2E;
+  --bg-tint: #161617;
+  --bg-hover: #333336;
+  --glass-bg: rgba(22, 22, 23, 0.80);
+  --glass-drawer: rgba(22, 22, 23, 0.94);
 
   --ink-primary: #F5F5F7;
   --ink-secondary: #D1D1D6;
-  --ink-muted: #98989D;
+  --ink-muted: #86868B;
 
   --border-hairline: rgba(255, 255, 255, 0.10);
   --border-strong: rgba(255, 255, 255, 0.22);
@@ -166,8 +166,8 @@ body {
   --rail-active-ink: #FFFFFF;
   --rail-active-muted: rgba(255, 255, 255, 0.90);
 
-  --accent-primary: #3DA3FF;
-  --accent-primary-hover: #67B8FF;
+  --accent-primary: #2997FF;
+  --accent-primary-hover: #5AC8FA;
   --accent-primary-soft: rgba(41, 151, 255, 0.14);
   --accent-primary-border: rgba(41, 151, 255, 0.34);
 
@@ -183,8 +183,8 @@ body {
   --accent-warn-soft: rgba(251, 191, 36, 0.13);
   --accent-warn-border: rgba(251, 191, 36, 0.32);
 
-  --accent-fill-primary: #006CE0;
-  --accent-fill-primary-hover: #0058B8;
+  --accent-fill-primary: #0071E3;
+  --accent-fill-primary-hover: #0076DF;
   --accent-fill-valid: #1B7A43;
   --accent-fill-danger: #C92A2A;
   --on-accent-ink: #FFFFFF;

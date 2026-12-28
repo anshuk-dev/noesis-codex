@@ -30,7 +30,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Sophos',
     tagline: 'Western, Political, Moral, Aesthetics, Continental & Indian Philosophy',
     coverage: '23 Suites · 5,750 Qs',
-    url: 'https://anshuk-dev.github.io/sophos-codex/',
+    url: 'https://sophos-codex.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/sophos-codex',
   },
   {
@@ -39,7 +39,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Bodhi',
     tagline: 'Early Buddhism, Abhidhamma, Madhyamaka, Yogacara, Pramana & Zen',
     coverage: '23 Suites · 5,750 Qs',
-    url: 'https://anshuk-dev.github.io/bodhi-codex/',
+    url: 'https://bodhi-codex.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/bodhi-codex',
   },
   {
@@ -48,7 +48,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Noesis',
     tagline: 'Philosophy of Mind, CogSci, Neurophilosophy, AI, Science, Explainability & XAI',
     coverage: '18 Suites · 5,400 Qs',
-    url: 'https://anshuk-dev.github.io/noesis-codex/',
+    url: 'https://noesis-codex.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/noesis-codex',
   },
   {
@@ -57,7 +57,7 @@ export const CODEX_NETWORK: CodexPortalEntry[] = [
     shortName: 'Books',
     tagline: 'Unified Neuroscience (EN/HI), Mind, AI, Western & Buddhist Primary Canon',
     coverage: '809 Works · 93 OA',
-    url: 'https://anshuk-dev.github.io/codex-booklist/',
+    url: 'https://codex-books.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/codex-booklist',
   },
 ];
@@ -80,7 +80,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Passcode Portal',
     coverage: '382 Monographs',
     tagline: 'Online Aetheria PDF Reader via auto-synced Cloudflare Tunnel (Passcode protected)',
-    url: 'https://anshuk-dev.github.io/codex-booklist/reader.html',
+    url: 'https://codex-books.pages.dev/reader.html',
     repoUrl: 'https://github.com/anshuk-dev/books-reader',
   },
   {
@@ -90,7 +90,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: '7 Pitaka Treatises',
     tagline: 'Canonical Abhidhamma Reader covering Dhammasangani through Patthana Conditional Relations',
-    url: 'https://anshuk-dev.github.io/abhidhamma-reader/',
+    url: 'https://abhidhamma-app.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/abhidhamma-reader',
   },
   {
@@ -109,7 +109,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: 'Rapid Recall',
     tagline: 'Fast interview & revision bank for general philosophy canons',
-    url: 'https://anshuk-dev.github.io/philosophy-question-bank/',
+    url: 'https://phil-qbank.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/philosophy-question-bank',
   },
   {
@@ -119,7 +119,7 @@ export const COMPANION_LIBRARIES: CompanionLibraryEntry[] = [
     access: 'Public App',
     coverage: 'Rapid Recall',
     tagline: 'Fast interview & revision bank for Philosophy of Mind, Neuroscience & AI',
-    url: 'https://anshuk-dev.github.io/philosophy-mind-neuro-ai-bank/',
+    url: 'https://mind-qbank.pages.dev/',
     repoUrl: 'https://github.com/anshuk-dev/philosophy-mind-neuro-ai-bank',
   },
 ];

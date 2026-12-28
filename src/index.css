@@ -3345,3 +3345,102 @@ a.codex-eco-card:hover {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+/* ==========================================================================
+   Apple Design Taste (/apple-design-taste) — Precision Polish Layer
+   ========================================================================== */
+:root {
+  --adt-ease-standard: cubic-bezier(0.4, 0, 0.6, 1);
+  --adt-ease-enter: cubic-bezier(0, 0, 0.2, 1);
+  --adt-ease-soft: cubic-bezier(0, 0, 0.5, 1);
+}
+
+body {
+  letter-spacing: -0.018em;
+}
+
+.topbar {
+  min-height: 52px;
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+  backdrop-filter: saturate(180%) blur(20px);
+  transition: background-color 0.28s var(--adt-ease-standard);
+}
+
+.topbar-inner {
+  min-height: 52px;
+}
+
+@media (max-width: 833px) {
+  .topbar,
+  .topbar-inner {
+    min-height: 48px;
+  }
+}
+
+.suite-header {
+  padding: 18px 0 14px;
+  margin-bottom: 12px;
+}
+
+.suite-header-title {
+  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, var(--heading-font, var(--font-sans));
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.07;
+}
+
+.section-title {
+  font-family: "SF Pro Display", -apple-system, BlinkMacSystemFont, var(--heading-font, var(--font-sans));
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  line-height: 1.12;
+}
+
+.surface-panel {
+  border-radius: var(--radius-panel, 24px);
+  box-shadow: none;
+  border: var(--card-border, 1px solid var(--border-hairline));
+}
+
+.btn,
+.filter-pill,
+.topbar-tab,
+.topbar-domain-pill,
+.topbar-scholia-pill,
+.topbar-typo-btn,
+.topbar-network-btn {
+  border-radius: 980px;
+  transition:
+    background-color 100ms linear,
+    color 100ms linear,
+    border-color 100ms linear,
+    transform 0.2s var(--adt-ease-soft);
+}
+
+.btn:active:not(:disabled),
+.filter-pill:active,
+.topbar-tab:active {
+  transform: scale(0.985);
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring, #0071E3);
+  outline-offset: 2px;
+}
+
+.suite-rail,
+.scholia-rail {
+  transition-timing-function: var(--adt-ease-enter);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
